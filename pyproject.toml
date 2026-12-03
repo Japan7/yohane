@@ -17,7 +17,7 @@ torch = ["torch==2.15.0", "torchaudio==2.11.1", "torchcodec==0.17.0"]
 vocal-remover = ["vocal-remover"]
 
 [dependency-groups]
-dev = ["pyright==1.1.414", "ruff==0.17.6"]
+dev = ["ruff==0.17.6", "ty==1.1.0"]
 
 [tool.uv.sources]
 yohane-cli = { workspace = true }
@@ -39,9 +39,11 @@ build-backend = "hatchling.build"
 [tool.hatch.version]
 source = "vcs"
 
-[tool.pyright]
-pythonVersion = "3.11"
-reportDeprecated = true
+[tool.ty.src]
+exclude = ["notebook"]
+
+[tool.ty.rules]
+deprecated = "error"
 
 [tool.ruff]
 exclude = ["notebook"]

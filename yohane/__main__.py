@@ -2,7 +2,7 @@ import logging
 import os
 
 try:
-    from yohane_cli import app  # type: ignore
+    from yohane_cli import app
 except ImportError:
     app = None
 

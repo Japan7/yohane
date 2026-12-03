@@ -42,7 +42,7 @@ class TorchAudioForcedAligner(ForcedAligner):
         super().__init__()
         self.tokenizer = self.bundle.get_tokenizer()
         self.model = self.bundle.get_model()
-        self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")  # pyright: ignore[reportPrivateImportUsage]
+        self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
         self.model.to(self.device)
         self.aligner = self.bundle.get_aligner()
 
@@ -66,29 +66,29 @@ class Wav2Vec2ForcedAligner(ForcedAligner):
         self.model_id = model
         self.processor = Wav2Vec2Processor.from_pretrained(model)
         self.model = Wav2Vec2ForCTC.from_pretrained(model)
-        self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")  # pyright: ignore[reportPrivateImportUsage]
-        self.model.to(self.device)  # pyright: ignore[reportArgumentType]
+        self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+        self.model.to(self.device)
         blank = self.model.config.pad_token_id
         assert blank is not None
         self.blank = blank
 
     @property
     def tokenizer(self) -> Wav2Vec2CTCTokenizer:
-        return self.processor.tokenizer  # pyright: ignore[reportAttributeAccessIssue]
+        return self.processor.tokenizer
 
     def tokenize(self, batch: list[str]):
         return [self.tokenizer.encode(e, add_special_tokens=False) for e in batch]
 
     def align(self, tokens: list[list[int]], waveform: torch.Tensor, sample_rate: int):
         logger.info(f"Wav2Vec2ForcedAligner: running {self.model_id} on {self.device=}")
-        target_sample_rate = self.processor.feature_extractor.sampling_rate  # pyright: ignore[reportAttributeAccessIssue]
+        target_sample_rate = self.processor.feature_extractor.sampling_rate
         waveform = resample(waveform, sample_rate, target_sample_rate)
         sample_rate = target_sample_rate
         waveform = waveform.mean(0)
         inputs = self.processor(
             audio=waveform.numpy(),
-            sampling_rate=sample_rate,  # pyright: ignore[reportCallIssue]
-            return_tensors="pt",  # pyright: ignore[reportCallIssue]
+            sampling_rate=sample_rate,
+            return_tensors="pt",
         )
         with torch.inference_mode():
             outputs = self.model(**inputs.to(self.device))
@@ -164,7 +164,7 @@ class HybridDemucsSeparator(Separator):
         super().__init__()
         self.segment = segment
         self.overlap = overlap
-        self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")  # pyright: ignore[reportPrivateImportUsage]
+        self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
     def separate_sources(
         self,
@@ -183,7 +183,7 @@ class HybridDemucsSeparator(Separator):
         )
 
         sources_list = cast(list[str], model.sources)
-        final = torch.zeros(  # pyright: ignore[reportPrivateImportUsage]
+        final = torch.zeros(
             batch, len(sources_list), channels, length, device=self.device
         )
 
