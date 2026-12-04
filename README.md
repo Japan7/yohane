@@ -30,7 +30,7 @@ Open the provided [notebook](notebook/yohane.ipynb) in Google Colab and use thei
 - [FFmpeg](https://ffmpeg.org)
 
 ```sh
-uvx --from git+https://github.com/Japan7/yohane.git[cli] --python 3.14 yohane --help
+uvx --from git+https://github.com/Japan7/yohane.git[cli] --python 3.15 yohane --help
 ```
 
 #### With `pixi` (Conda)
