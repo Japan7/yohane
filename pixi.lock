@@ -194,7 +194,7 @@ environments:
       - pypi: git+https://github.com/Japan7/vocal-remover.git?branch=6.0.0b4#cbc6cbb349513995fa7c4d3594cce7e4e0aed89b
       - pypi: https://download-r2.pytorch.org/whl/cpu/torch-2.15.0%2Bcpu-cp314-cp314-manylinux_2_28_x86_64.whl
       - pypi: https://download-r2.pytorch.org/whl/cpu/torchaudio-2.11.1%2Bcpu-py3-none-manylinux_2_28_x86_64.whl
-      - pypi: https://download.pytorch.org/whl/cpu/torchcodec-0.17.0%2Bcpu-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+      - pypi: https://download.pytorch.org/whl/cpu/torchcodec-1.0.0%2Bcpu-py3-none-manylinux_2_27_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/05/18/38963ed164a09e2de52f2f8308937254bb7c1ec42ef6a9873d793c62f1bd/pycryptodomex-3.24.2-cp37-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/18/53/84099323c2ec4be98d935f63c033ac4151ee83836ca1050ede3b3aadf155/joblib-1.6.0-py3-none-any.whl
@@ -352,7 +352,7 @@ environments:
       - pypi: git+https://github.com/Japan7/vocal-remover.git?branch=6.0.0b4#cbc6cbb349513995fa7c4d3594cce7e4e0aed89b
       - pypi: https://download-r2.pytorch.org/whl/cpu/torch-2.15.0%2Bcpu-cp314-cp314-win_amd64.whl
       - pypi: https://download-r2.pytorch.org/whl/cpu/torchaudio-2.11.1%2Bcpu-py3-none-win_amd64.whl
-      - pypi: https://download.pytorch.org/whl/cpu/torchcodec-0.17.0%2Bcpu-cp314-cp314-win_amd64.whl
+      - pypi: https://download.pytorch.org/whl/cpu/torchcodec-1.0.0%2Bcpu-py3-none-win_amd64.whl
       - pypi: https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/18/53/84099323c2ec4be98d935f63c033ac4151ee83836ca1050ede3b3aadf155/joblib-1.6.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/1b/6d/3fba214c1e5e0f69991677ec3bc17023f0421776975e1de0c682dca475e2/safetensors-0.8.0-cp310-abi3-win_amd64.whl
@@ -579,7 +579,7 @@ environments:
       - pypi: git+https://github.com/Japan7/vocal-remover.git?branch=6.0.0b4#cbc6cbb349513995fa7c4d3594cce7e4e0aed89b
       - pypi: https://download-r2.pytorch.org/whl/cu132/torch-2.15.0%2Bcu132-cp314-cp314-manylinux_2_28_x86_64.whl
       - pypi: https://download-r2.pytorch.org/whl/cu132/torchaudio-2.11.1%2Bcu132-py3-none-manylinux_2_28_x86_64.whl
-      - pypi: https://download.pytorch.org/whl/cu132/torchcodec-0.17.0%2Bcu132-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+      - pypi: https://download.pytorch.org/whl/cu132/torchcodec-1.0.0%2Bcu132-py3-none-manylinux_2_27_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/05/18/38963ed164a09e2de52f2f8308937254bb7c1ec42ef6a9873d793c62f1bd/pycryptodomex-3.24.2-cp37-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
       - pypi: https://files.pythonhosted.org/packages/18/53/84099323c2ec4be98d935f63c033ac4151ee83836ca1050ede3b3aadf155/joblib-1.6.0-py3-none-any.whl
@@ -756,7 +756,7 @@ environments:
       - pypi: git+https://github.com/Japan7/vocal-remover.git?branch=6.0.0b4#cbc6cbb349513995fa7c4d3594cce7e4e0aed89b
       - pypi: https://download-r2.pytorch.org/whl/cu132/torch-2.15.0%2Bcu132-cp314-cp314-win_amd64.whl
       - pypi: https://download-r2.pytorch.org/whl/cu132/torchaudio-2.11.1%2Bcu132-py3-none-win_amd64.whl
-      - pypi: https://download.pytorch.org/whl/cu132/torchcodec-0.17.0%2Bcu132-cp314-cp314-win_amd64.whl
+      - pypi: https://download.pytorch.org/whl/cu132/torchcodec-1.0.0%2Bcu132-py3-none-win_amd64.whl
       - pypi: https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/18/53/84099323c2ec4be98d935f63c033ac4151ee83836ca1050ede3b3aadf155/joblib-1.6.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/1b/6d/3fba214c1e5e0f69991677ec3bc17023f0421776975e1de0c682dca475e2/safetensors-0.8.0-cp310-abi3-win_amd64.whl
@@ -952,6 +952,7 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/4c/e1/016c3d9c9c6e5a457d615cfbcf6bcd01a4cabde82c639776be23365186c1/numpy-2.5.5-cp314-cp314-macosx_14_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/54/1b/831f2de4840a25db1dd7b1afea433ccafe6bb10aca07e13264f2079462d0/threadpoolctl-3.8.0-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/58/9a/98839d886486831d5cbc8ed683902882f8b1a67f65d4064fde23280cc19f/torchcodec-1.0.0-py3-none-macosx_14_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/5b/a6/5bc38ad74a5705bcfdf1fd4e2009a62638a45dc246e3b0fc8a86e8c9ff4b/pydantic_core-2.50.5-cp314-cp314-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/5e/b1/9530d6bee606979d54501adcc767d958a38929827f11a524b0d93429d2ad/annotated_doc-0.0.7-py3-none-any.whl
@@ -992,7 +993,6 @@ environments:
       - pypi: https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/c0/bb/03ad4489fe19a410fe0065bbfb5424d28455eac9115e9cee7a56b6b1ec37/decorator-5.3.2-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/c3/52/5fbb203394cc852334d1575cc020f6bcec768d2265355984dfd361968f36/standard_aifc-3.13.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/c7/e0/78fd92b246cc0a9a0800306d82a743ec990105310595b68698061964574e/torchcodec-0.17.0-cp314-cp314-macosx_14_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/c9/31/5f0ac2f1a1c67423c995c731a11cd4ad05d081a2be969d74f868bdb9cc70/markdown_it_py-4.3.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/d4/f2/ef25e2085e92dcaeaa675331e443923aed2006f6fe2d984e15d8b8d40766/hf_xet-1.8.0-cp38-abi3-macosx_11_0_arm64.whl
       - pypi: https://files.pythonhosted.org/packages/d7/4f/6429bb372197194e65bb33885cd112c7008c2b9cf7496285874aa274e506/filelock-4.3.2-py3-none-any.whl
@@ -6045,12 +6045,12 @@ packages:
   - transformers>=5,<6
   - torch==2.15.0 ; extra == 'cli'
   - torchaudio==2.11.1 ; extra == 'cli'
-  - torchcodec==0.17.0 ; extra == 'cli'
+  - torchcodec==1.0.0 ; extra == 'cli'
   - vocal-remover @ git+https://github.com/Japan7/vocal-remover.git@6.0.0b4 ; extra == 'cli'
   - yohane-cli @ ./yohane-cli ; extra == 'cli'
   - torch==2.15.0 ; extra == 'torch'
   - torchaudio==2.11.1 ; extra == 'torch'
-  - torchcodec==0.17.0 ; extra == 'torch'
+  - torchcodec==1.0.0 ; extra == 'torch'
   - vocal-remover @ git+https://github.com/Japan7/vocal-remover.git@6.0.0b4 ; extra == 'vocal-remover'
   requires_python: '>=3.11'
 - pypi: ./yohane-cli
@@ -6186,46 +6186,46 @@ packages:
   requires_dist:
   - torch>=2.11
   requires_python: '>=3.10'
-- pypi: https://download.pytorch.org/whl/cpu/torchcodec-0.17.0%2Bcpu-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+- pypi: https://download.pytorch.org/whl/cpu/torchcodec-1.0.0%2Bcpu-py3-none-manylinux_2_27_x86_64.whl
   name: torchcodec
-  version: 0.17.0+cpu
-  sha256: f4974d75c339e71f6c57af96cc25379307e7d9f1422894acedcb39a2a9e67e6a
+  version: 1.0.0+cpu
+  sha256: ca6c7909c2b824daabc0fc930684d7520c6560f45c51f86b4ee6881a0836d302
   index: https://download.pytorch.org/whl/cpu
   requires_dist:
   - numpy ; extra == 'dev'
   - pytest ; extra == 'dev'
   - pillow ; extra == 'dev'
-  requires_python: '>=3.10'
-- pypi: https://download.pytorch.org/whl/cpu/torchcodec-0.17.0%2Bcpu-cp314-cp314-win_amd64.whl
+  requires_python: '>=3.11'
+- pypi: https://download.pytorch.org/whl/cpu/torchcodec-1.0.0%2Bcpu-py3-none-win_amd64.whl
   name: torchcodec
-  version: 0.17.0+cpu
-  sha256: b4a33af2d0e049ef7872e06ea65305bbdb0e1fba15ba760cffdd06ac2de20955
+  version: 1.0.0+cpu
+  sha256: e31ce06c2712f4b8be91c5673c8bc8286610fa2f32b9c11b7db5075deaf66150
   index: https://download.pytorch.org/whl/cpu
   requires_dist:
   - numpy ; extra == 'dev'
   - pytest ; extra == 'dev'
   - pillow ; extra == 'dev'
-  requires_python: '>=3.10'
-- pypi: https://download.pytorch.org/whl/cu132/torchcodec-0.17.0%2Bcu132-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+  requires_python: '>=3.11'
+- pypi: https://download.pytorch.org/whl/cu132/torchcodec-1.0.0%2Bcu132-py3-none-manylinux_2_27_x86_64.whl
   name: torchcodec
-  version: 0.17.0+cu132
-  sha256: 9ddc799564a9c8b4de6f32fdcae84ce2332d30050c87117926ea5f6c16f9af32
+  version: 1.0.0+cu132
+  sha256: 95b9a0f5fc9dbdb159481b3ab2d646af1e01d7f3182d829828c41d093641cdb4
   index: https://download.pytorch.org/whl/cu132
   requires_dist:
   - numpy ; extra == 'dev'
   - pytest ; extra == 'dev'
   - pillow ; extra == 'dev'
-  requires_python: '>=3.10'
-- pypi: https://download.pytorch.org/whl/cu132/torchcodec-0.17.0%2Bcu132-cp314-cp314-win_amd64.whl
+  requires_python: '>=3.11'
+- pypi: https://download.pytorch.org/whl/cu132/torchcodec-1.0.0%2Bcu132-py3-none-win_amd64.whl
   name: torchcodec
-  version: 0.17.0+cu132
-  sha256: 637992360ba0aca06dc56855ee392922209ef745d7b97e32510cfe13aa4345fd
+  version: 1.0.0+cu132
+  sha256: b903e91df595bd4ade145dc79ffe93036d2c4f01e4779816dca9206f4efe5544
   index: https://download.pytorch.org/whl/cu132
   requires_dist:
   - numpy ; extra == 'dev'
   - pytest ; extra == 'dev'
   - pillow ; extra == 'dev'
-  requires_python: '>=3.10'
+  requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl
   name: h11
   version: 0.16.0
@@ -7072,6 +7072,15 @@ packages:
   version: 3.8.0
   sha256: f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da
   requires_python: '>=3.10'
+- pypi: https://files.pythonhosted.org/packages/58/9a/98839d886486831d5cbc8ed683902882f8b1a67f65d4064fde23280cc19f/torchcodec-1.0.0-py3-none-macosx_14_0_arm64.whl
+  name: torchcodec
+  version: 1.0.0
+  sha256: 7c9af80d753d575d2e0afe51e8ad9d8aed450ce8900bc9015e7139c77c3318f5
+  requires_dist:
+  - numpy ; extra == 'dev'
+  - pytest ; extra == 'dev'
+  - pillow ; extra == 'dev'
+  requires_python: '>=3.11'
 - pypi: https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl
   name: idna
   version: '3.20'
@@ -7876,15 +7885,6 @@ packages:
   name: brotli
   version: 1.2.1
   sha256: a998857af4fcd19920bdf5f30f0f1a23f38472a703d33e49168cd4fd32438377
-- pypi: https://files.pythonhosted.org/packages/c7/e0/78fd92b246cc0a9a0800306d82a743ec990105310595b68698061964574e/torchcodec-0.17.0-cp314-cp314-macosx_14_0_arm64.whl
-  name: torchcodec
-  version: 0.17.0
-  sha256: 9567427ba28cee36704104f66bbaebfc210b89204fceb3063ca09a3fdeb0ac02
-  requires_dist:
-  - numpy ; extra == 'dev'
-  - pytest ; extra == 'dev'
-  - pillow ; extra == 'dev'
-  requires_python: '>=3.10'
 - pypi: https://files.pythonhosted.org/packages/c9/31/5f0ac2f1a1c67423c995c731a11cd4ad05d081a2be969d74f868bdb9cc70/markdown_it_py-4.3.0-py3-none-any.whl
   name: markdown-it-py
   version: 4.3.0

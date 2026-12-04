@@ -23,19 +23,19 @@ vocal-remover = { git = "https://github.com/Japan7/vocal-remover.git", branch = 
 [target."cu134-*".pypi-dependencies]
 torch = { version = "==2.15.0", index = "https://download.pytorch.org/whl/cu134" }
 torchaudio = { version = "==2.11.1", index = "https://download.pytorch.org/whl/cu134" }
-torchcodec = { version = "==0.17.0", index = "https://download.pytorch.org/whl/cu134" }
+torchcodec = { version = "==1.0.0", index = "https://download.pytorch.org/whl/cu134" }
 
 [target."cu132-*".pypi-dependencies]
 torch = { version = "==2.15.0", index = "https://download.pytorch.org/whl/cu132" }
 torchaudio = { version = "==2.11.1", index = "https://download.pytorch.org/whl/cu132" }
-torchcodec = { version = "==0.17.0", index = "https://download.pytorch.org/whl/cu132" }
+torchcodec = { version = "==1.0.0", index = "https://download.pytorch.org/whl/cu132" }
 
 [target."cpu-*".pypi-dependencies]
 torch = { version = "==2.15.0", index = "https://download.pytorch.org/whl/cpu" }
 torchaudio = { version = "==2.11.1", index = "https://download.pytorch.org/whl/cpu" }
-torchcodec = { version = "==0.17.0", index = "https://download.pytorch.org/whl/cpu" }
+torchcodec = { version = "==1.0.0", index = "https://download.pytorch.org/whl/cpu" }
 
 [target."osx-*".pypi-dependencies]
 torch = "==2.15.0"
 torchaudio = "==2.11.1"
-torchcodec = "==0.17.0"
+torchcodec = "==1.0.0"
