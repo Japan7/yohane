@@ -2651,7 +2651,7 @@ wheels = [
 
 [[package]]
 name = "typer"
-version = "0.32.0"
+version = "0.33.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "annotated-doc" },
@@ -2659,10 +2659,11 @@ dependencies = [
     { name = "pydantic" },
     { name = "rich" },
     { name = "shellingham" },
+    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/db/3b/e883abe2e756762a2ba92de4e9f469d350c58889be5403ed33c701d1a78c/typer-0.32.0.tar.gz", hash = "sha256:67415ea9f7c270938ffd3957b026845e4b98127537d731d78f6a71f84f4417a4", size = 216540, upload-time = "2026-12-30T09:55:49.373Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6a/eb/6d22c1ff20748ec08bc77d92c6b02307448ca382d32c53f11cf898dce6c9/typer-0.33.0.tar.gz", hash = "sha256:efef0de082a72f37737f68075b41218c9445c7271b79be0f177a7195e7ffc37b", size = 217804, upload-time = "2026-12-30T13:36:28.535Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1d/88/8ed2c43b269f78ad0bc7537d2ec65492f71fafae2b1569a040895e5a626a/typer-0.32.0-py3-none-any.whl", hash = "sha256:25b1bb0fc2be6150c178fbb2a81af132e661b0778869a565160aa6224c132105", size = 125012, upload-time = "2026-12-30T09:55:47.606Z" },
+    { url = "https://files.pythonhosted.org/packages/6a/74/6b3b3586ebfc4a28faedf7ee8ca1c267913f51a9d781b712443b790f63b4/typer-0.33.0-py3-none-any.whl", hash = "sha256:d4c1e13f5b76f7f97fd678f7da7fcefa7ec7c30a11e81715b33fbed97491e691", size = 125766, upload-time = "2026-12-30T13:36:27.255Z" },
 ]
 
 [[package]]
@@ -2933,7 +2934,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "click", specifier = "==8.5.1" },
-    { name = "typer", specifier = "==0.32.0" },
+    { name = "typer", specifier = "==0.33.0" },
     { name = "yt-dlp", extras = ["default"], specifier = "==2026.12.12" },
 ]
 
